@@ -8,6 +8,7 @@ spec/dummy/tmp/
 doc/
 .yardoc/
 Gemfile.lock
-.vscode
 .DS_Store
 tmp/
+config.bat
+node_modules
